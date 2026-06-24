@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TwinCode AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Highlight.js -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/tokyo-night-dark.min.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <!-- MathJax -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <link rel="icon" type="image/png" href="TwinCodeIcon.png">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src=""script.js"></script>
+</head>
+
+<body>
+
+<div class="background-overlay"></div>
+
+<div class="app">
+
+    <!-- LEFT RAIL -->
+
+    <aside class="rail">
+
+        <div class="rail-logo">
+            <img src="TwinCodeIcon.png" alt="TwinCode">
+        </div>
+
+        <button class="rail-btn" id="new-chat-btn">
+            +
+        </button>
+
+        <button class="rail-btn">
+            ⚙
+        </button>
+
+    </aside>
+
+    <!-- CHAT HISTORY -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-header">
+
+            <h2>Expeditions</h2>
+
+            <button id="new-expedition">
+                + New Expedition
+            </button>
+
+        </div>
+
+        <div class="chat-history" id="chat-history">
+
+            <div class="history-item active">
+                Algebra Homework
+            </div>
+
+            <div class="history-item">
+                Physics Revision
+            </div>
+
+            <div class="history-item">
+                Python Project
+            </div>
+
+            <div class="history-item">
+                    History Essay
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN CHAT -->
+
+    <main class="main-chat">
+
+        <!-- HEADER -->
+
+        <header class="chat-header">
+
+            <div class="header-left">
+
+                <div class="status-dot"></div>
+
+                <div>
+                    <h1>TwinCode</h1>
+                    <p>Climb the peak of knowledge.</p>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- CHAT AREA -->
+
+        <div id="chat-display" class="chat-display">
+
+            <!-- WELCOME SCREEN -->
+
+            <h3 class="popular-title">
+                Popular Expeditions
+            </h3>
+
+            <div class="welcome-screen" id="welcome-screen">
+
+                <div class="welcome-logo">
+
+                    <img src="TwinCodeIcon.png" alt="TwinCode">
+
+                </div>
+
+                <div class="hero-badge">
+                    Powered by TwinCode AI
+                </div>
+
+                <h1>Welcome to TwinCode</h1>
+
+                <p>
+                    <p>
+                        Your AI guide for learning,
+                        coding, problem-solving,
+                        and discovery.
+
+                        <br><br>
+
+                        What mountain shall we climb today?
+                    </p>
+                </p>
+
+                <div class="quick-actions">
+
+                    <button class="action-card"
+                    data-prompt="How do I...">
+                        <span>📚</span>
+                        <h3>Learn Something</h3>
+                    </button>
+
+                    <button class="action-card"
+                    data-prompt="Solve this problem...">
+                        <span>🧮</span>
+                        <h3>Solve a Problem</h3>
+                    </button>
+
+                    <button class="action-card"
+                    data-prompt="Help me write code for...">
+                        <span>💻</span>
+                        <h3>Write Code</h3>
+                    </button>
+
+                    <button class="action-card"
+                    data-prompt="Help me study this...">
+                        <span>🚀</span>
+                        <h3>General Stuff</h3>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- INPUT BAR -->
+
+        <div class="input-wrapper">
+
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Ask TwinCode anything..."
+                    autocomplete="off"
+                >
+
+                <button id="send-btn">
+
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2">
+
+                        <path d="M22 2L11 13"/>
+                        <path d="M22 2L15 22L11 13L2 9L22 2"/>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
